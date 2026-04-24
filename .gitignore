@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.playwright-mcp/
+.sisyphus/
+
+qa-*.png
+qa-*.txt
+qa-*.md
+
+.DS_Store
+Thumbs.db
