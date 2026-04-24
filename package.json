@@ -1,0 +1,38 @@
+{
+	"name": "polygon-editor-web-components",
+	"version": "1.0.0",
+	"description": "Interactive polygon editor built with vanilla JavaScript, Web Components and Canvas.",
+	"type": "module",
+	"author": "discxrd",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/discxrd/polygon-editor-web-components.git"
+	},
+	"bugs": {
+		"url": "https://github.com/discxrd/polygon-editor-web-components/issues"
+	},
+	"homepage": "https://github.com/discxrd/polygon-editor-web-components#readme",
+	"keywords": [
+		"canvas",
+		"web-components",
+		"vanilla-javascript",
+		"frontend-test",
+		"polygon-editor"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"start": "webpack serve --mode development --open",
+		"build": "webpack --mode production"
+	},
+	"devDependencies": {
+		"css-loader": "^7.1.2",
+		"html-webpack-plugin": "^5.6.3",
+		"style-loader": "^4.0.0",
+		"webpack": "^5.97.1",
+		"webpack-cli": "^6.0.1",
+		"webpack-dev-server": "^5.2.0"
+	}
+}
